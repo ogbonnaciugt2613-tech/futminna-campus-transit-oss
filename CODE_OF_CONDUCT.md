@@ -28,16 +28,16 @@ This applies in all project spaces and when someone represents the project in pu
 
 ## Reporting and enforcement
 
-Report incidents to the maintainers at [CONTACT EMAIL]. Reports are reviewed promptly and fairly, and the reporter's privacy is protected. Maintainers may edit or remove contributions that break this code, and will explain why.
+Report incidents to the maintainers at ogbonnaciugt2613@st.futminna.edu.ng. Reports are reviewed promptly and fairly, and the reporter's privacy is protected. Maintainers may edit or remove contributions that break this code, and will explain why.
 
 ## Enforcement guidelines
 
-| Level | Example | Consequence |
-|---|---|---|
-| 1. Correction | Inappropriate language | Private written warning with an explanation |
-| 2. Warning | A single incident or series of actions | Warning, and no contact with those involved for a set period |
-| 3. Temporary ban | A serious or sustained violation | No interaction with the community for a set period |
-| 4. Permanent ban | A pattern of violations, harassment or aggression | Permanent removal from the community |
+| Level            | Example                                           | Consequence                                                  |
+| ---------------- | ------------------------------------------------- | ------------------------------------------------------------ |
+| 1. Correction    | Inappropriate language                            | Private written warning with an explanation                  |
+| 2. Warning       | A single incident or series of actions            | Warning, and no contact with those involved for a set period |
+| 3. Temporary ban | A serious or sustained violation                  | No interaction with the community for a set period           |
+| 4. Permanent ban | A pattern of violations, harassment or aggression | Permanent removal from the community                         |
 
 ## Attribution
 
